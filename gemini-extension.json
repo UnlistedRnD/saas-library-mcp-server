@@ -1,0 +1,10 @@
+{
+  "name": "saas-library",
+  "version": "1.0.0",
+  "description": "Let makers submit, edit and manage their SaaS Library listings from an AI assistant.",
+  "mcpServers": {
+    "saas-library": {
+      "httpUrl": "https://www.saaslibrary.io/mcp"
+    }
+  }
+}
